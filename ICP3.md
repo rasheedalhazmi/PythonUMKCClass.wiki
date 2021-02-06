@@ -15,3 +15,7 @@ Last part is to use Numpy to create a program that have arrays 4 by 5 having onl
 
 Photo of the Output.
 [[https://github.com/rasheedalhazmi/PythonUMKCClass/blob/main/ICP3/Screenshoots/Numpy.png]]
+
+
+Thank you,
+Rasheed

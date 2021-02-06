@@ -1,4 +1,4 @@
-This is the ICP3 for python/deep learning class.
+This is the ICP3 for python/deep learning class.   Youtube link : https://youtu.be/i4h-qZYAIpQ
 I will use the same methods of inheritance and multiple inheritance, Numpy and web scraping, also the programs will be based on Object Oriented concept such as classes, constructions and inheritance.
 
 First part of the ICP is to create a program which will count the number of employees including their information and salaries. and to have a function to get the average of the salaries. Also I need to inherit the information from on class to another.

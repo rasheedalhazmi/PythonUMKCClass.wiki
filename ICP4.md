@@ -15,3 +15,6 @@ screenshot of the output.
 The last part is to implement linear SVM method on the same data of the second file "glass.csv"
 screenshot of the output.
 [[https://github.com/rasheedalhazmi/PythonUMKCClass/blob/main/ICP4/screenshots/SVM.png]]
+
+
+Thank you, Rasheed Alhazmi

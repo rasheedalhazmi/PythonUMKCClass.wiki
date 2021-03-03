@@ -24,4 +24,5 @@ Figure of the elbow method
 [[https://github.com/rasheedalhazmi/PythonUMKCClass/blob/main/ICP6/Screenshot/Screen%20Shot%202021-03-03%20at%202.28.33%20PM.png]]
 
 
+The original score is showing and following that with two scores one after scaling and the other after PCA 
 [[https://github.com/rasheedalhazmi/PythonUMKCClass/blob/main/ICP6/Screenshot/Screen%20Shot%202021-03-03%20at%202.28.47%20PM.png]]

@@ -13,6 +13,9 @@ calculate the score for the clustering
 
 3rd task is to apply PCA on the same data set , and apply K means on the PCA result.
 
+Video link: https://youtu.be/S19vVTDO9M8
+
+
 [[https://github.com/rasheedalhazmi/PythonUMKCClass/blob/main/ICP6/Screenshot/Screen%20Shot%202021-03-03%20at%202.29.34%20PM.png]]
 
 Figure of the elbow method

@@ -1,5 +1,7 @@
 This is ICP 7.
 
+Video link: https://youtu.be/BhFIV_5DHhE
+
 We will focus on text processing like unigram, bigram, trigram, tokenization, pos tagging, lemmatization, normalization, entity extraction, language model. Learning these features will help us for more meaningful project as document classification, spelling corrector, document summarization, etc.
 
 

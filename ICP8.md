@@ -1,5 +1,7 @@
 This is ICP8 for Deep Learning on Keras.
 
+Video link : https://youtu.be/iW6SjXsgKUA 
+
 We will use predicting the diabetes disease as a use case for this ICP. 
 Keras Basics is the programming elements.
 

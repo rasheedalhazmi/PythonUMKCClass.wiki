@@ -1,6 +1,8 @@
 This is wiki report for ICP 9 in Deep learning.
 
 Video link: https://youtu.be/YcA3D3fYjlU
+
+
 In this ICP, we are going to cover Neural Network, Backpropagation, Activation Function, Linear Regression, Cost/Loss Functions, Gradient Descent (Optimization Algorithm) and Learning Rate.
 
 We have been giving the main source code in the class, and we need to perform some tasks on it.

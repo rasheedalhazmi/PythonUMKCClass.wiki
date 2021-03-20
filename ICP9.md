@@ -27,3 +27,9 @@ Last task is to run the same code without scaling the images and check the perfo
 
 
 [[https://github.com/rasheedalhazmi/PythonUMKCClass/blob/main/ICP9/Screenshot/9.5.png]]
+
+
+
+
+Thank you,
+Rasheed Alhazmi

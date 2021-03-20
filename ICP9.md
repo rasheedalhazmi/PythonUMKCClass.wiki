@@ -16,7 +16,14 @@ The Second task is to get Plot for one of the images in the test data, but I did
 [[https://github.com/rasheedalhazmi/PythonUMKCClass/blob/main/ICP9/Screenshot/9.2.png]]
 
 
-The third task is to try to change the number of hidden layer and the activation to tanh or sigmoid and see what happens.
 [[https://github.com/rasheedalhazmi/PythonUMKCClass/blob/main/ICP9/Screenshot/9.3.png]]
+
+
+The third task is to try to change the number of hidden layer and the activation to tanh or sigmoid and see what happens.
+
+Last task is to run the same code without scaling the images and check the performance.
+
 [[https://github.com/rasheedalhazmi/PythonUMKCClass/blob/main/ICP9/Screenshot/9.4.png]]
+
+
 [[https://github.com/rasheedalhazmi/PythonUMKCClass/blob/main/ICP9/Screenshot/9.5.png]]

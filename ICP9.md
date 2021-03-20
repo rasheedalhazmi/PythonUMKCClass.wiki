@@ -1,0 +1,5 @@
+[[https://github.com/rasheedalhazmi/PythonUMKCClass/blob/main/ICP9/Screenshot/9.1.png]]
+[[https://github.com/rasheedalhazmi/PythonUMKCClass/blob/main/ICP9/Screenshot/9.2.png]]
+[[https://github.com/rasheedalhazmi/PythonUMKCClass/blob/main/ICP9/Screenshot/9.3.png]]
+[[https://github.com/rasheedalhazmi/PythonUMKCClass/blob/main/ICP9/Screenshot/9.4.png]]
+[[https://github.com/rasheedalhazmi/PythonUMKCClass/blob/main/ICP9/Screenshot/9.5.png]]

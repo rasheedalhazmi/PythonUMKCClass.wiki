@@ -11,7 +11,12 @@ First one is to get the Plot for loss and accuracy for both training data and va
 The Second task is to get Plot for one of the images in the test data, but I did it for both images, and then do inferencing to check what is the prediction of the model on that images.
 
 [[https://github.com/rasheedalhazmi/PythonUMKCClass/blob/main/ICP9/Screenshot/9.1.png]]
+
+
 [[https://github.com/rasheedalhazmi/PythonUMKCClass/blob/main/ICP9/Screenshot/9.2.png]]
+
+
+The third task is to try to change the number of hidden layer and the activation to tanh or sigmoid and see what happens.
 [[https://github.com/rasheedalhazmi/PythonUMKCClass/blob/main/ICP9/Screenshot/9.3.png]]
 [[https://github.com/rasheedalhazmi/PythonUMKCClass/blob/main/ICP9/Screenshot/9.4.png]]
 [[https://github.com/rasheedalhazmi/PythonUMKCClass/blob/main/ICP9/Screenshot/9.5.png]]
